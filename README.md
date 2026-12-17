@@ -1,5 +1,4 @@
 # cs-320
-Portfolio Submissions
 
 **How can I ensure that my code, program, or software is functional and secure?**
 
